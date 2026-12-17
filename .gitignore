@@ -1,0 +1,14 @@
+# Datasets and downloaded media
+data/
+Excercises/data/
+HW4/
+*.zip
+*.tar.gz
+tubingen.jpg
+starry_night.jpg
+
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
